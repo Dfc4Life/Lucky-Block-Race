@@ -1,0 +1,22 @@
+{
+    "format_version": "1.26.50",
+    "minecraft:block": {
+        "description": {
+            "identifier": "lbr:lb",
+            "menu_category": {
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:collision_box": true,
+            "minecraft:custom_components": [],
+            "minecraft:material_instances":{
+                "*": {
+                    "render_method": "opaque",
+                    "tint_method": "none"
+                }
+            },
+            "minecraft:display_name": "§dLucky Block"
+        }
+    }
+}
