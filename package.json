@@ -11,5 +11,8 @@
     "watch": "tsc --watch"
   },
   "keywords": [],
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "@minecraft/server": "^2.12.0"
+  }
 }
