@@ -1,0 +1,16 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "The resource pack for Lucky Block Race",
+        "name": "Lucky Block Race RP",
+        "uuid": "f1281f3f-9e08-43dc-8a03-ac8c348b506f",
+        "pack_scope": "world",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [{
+        "type": "resources",
+        "uuid": "c35e1fbc-4146-4064-8874-58ab81511d95",
+        "version": [1, 0, 0]
+    }]
+}
