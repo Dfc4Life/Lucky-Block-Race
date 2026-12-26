@@ -3,26 +3,23 @@
     "header": {
         "description": "a map made to relive the old days of Lucky Blocks",
         "name": "Lucky Block Race BP",
-        "uuid": "4ec9b8b8-67bd-4c7b-98a6-384af0e6b260",
+        "uuid": "26d30475-9b38-499e-aaef-333a3b23ab1c",
         "version": [1, 0, 0],
         "min_engine_version": [1, 20, 0]
     },
     "modules": [{
         "type": "data",
-        "uuid": "47b9264a-e1d2-498a-8c27-0d7e15d3cbaa",
+        "uuid": "3a1ea375-bb38-4102-90ea-b1544131307f",
         "version": [1, 0, 0]
     }, {
         "type": "script",
-        "uuid": "365efd43-86b4-417f-9a37-4d59a8710fd3",
+        "uuid": "3faa0bb4-e150-4ca6-addf-01be96321aed",
         "version": [1, 0, 0],
-        "entry": "scripts/main.js"
+        "entry": "scripts/main/main.js"
     }],
     "dependencies": [{
         "module_name": "@minecraft/server",
         "version": "2.12.0"
-    },
-    {
-        "uuid": "f1281f3f-9e08-43dc-8a03-ac8c348b506f"
     }
 ],
     "metadata": {

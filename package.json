@@ -1,5 +1,6 @@
 {
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "typescript": "^7.1.2"
   },
   "name": "lucky-block-race",
@@ -8,11 +9,13 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "watch": "tsc --watch"
+    "watch": "tsc --watch",
+    "build": "tsc --noEmit && esbuild src/registry/registry.ts --bundle --format=esm --outfile=LBRBP/scripts/registry/registry.js --external:@minecraft/server --external:@minecraft/server-ui"
   },
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
-    "@minecraft/server": "^2.12.0"
+    "@minecraft/server": "^2.12.0",
+    "@minecraft/vanilla-data": "^1.26.70"
   }
 }

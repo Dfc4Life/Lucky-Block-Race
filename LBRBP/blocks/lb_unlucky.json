@@ -1,0 +1,16 @@
+{
+    "format_version": "1.26.50",
+    "minecraft:block": {
+        "description": {
+            "identifier": "lbr:lbu",
+            "menu_category": {
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:collision_box": true,
+            "minecraft:display_name": "§dunLucky Block",
+            "lbr:luck": {"mode": "unlucky"}
+        }
+    }
+}   
