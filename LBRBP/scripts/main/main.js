@@ -1,5 +1,6 @@
 import { world, system } from "@minecraft/server";
-import { rollOutcome, } from "../registry/registry";
+import { rollOutcome, teamPicker } from "../registry/registry";
+teamPicker();
 system.beforeEvents.startup.subscribe(({ blockComponentRegistry }) => {
     blockComponentRegistry.registerCustomComponent("lbr:luck", {
         onPlayerBreak(event, params) {
